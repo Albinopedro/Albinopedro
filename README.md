@@ -6,19 +6,17 @@
   
 </div>
 
-## 🚀 Sobre mim
+## Sobre mim
 
 Sou um **desenvolvedor web júnior** apaixonado por criar interfaces de usuário incríveis e intuitivas. Atualmente estudante no **Instituto de Telecomunicações** em Luanda, Angola, com foco em desenvolvimento frontend e expertise em **React** e **Laravel**.
 
-💡 **O que me motiva:** Transformar ideias em experiências digitais envolventes, sempre priorizando a melhor experiência do usuário.
-
-## 🛠️ Tecnologias & Ferramentas
+## Tecnologias & Ferramentas
 
 <div align="center">
   <img src="https://skillicons.dev/icons?i=react,nextjs,js,ts,html,css,tailwind,php,laravel,mysql,cs,c,dotnet,linux,ubuntu,git,github&perline=8" />
 </div>
 
-## 📈 Estatísticas GitHub
+## Estatísticas
 
 <div align="center">
   <img height="180em" src="https://github-readme-stats.vercel.app/api?username=Albinopedro&show_icons=true&theme=tokyonight&include_all_commits=true&count_private=true&hide_border=true" alt="Estatísticas do GitHub"/>
@@ -33,13 +31,13 @@ Sou um **desenvolvedor web júnior** apaixonado por criar interfaces de usuário
   <img src="https://github-readme-activity-graph.vercel.app/graph?username=Albinopedro&theme=tokyo-night&hide_border=true" alt="Gráfico de Atividade"/>
 </div>
 
-## 🏆 Conquistas GitHub
+## Conquistas
 
 <div align="center">
   <img src="https://github-profile-trophy.vercel.app/?username=Albinopedro&theme=tokyonight&no-frame=true&column=7" alt="Troféus GitHub"/>
 </div>
 
-## 🤝 Vamos Conectar!
+## Contactos
 
 <div align="center">
   
