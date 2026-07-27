@@ -13,7 +13,7 @@ Sou um **desenvolvedor web júnior** apaixonado por criar interfaces de usuário
 ## Tecnologias & Ferramentas
 
 <div align="center">
-<img src="https://skillicons.dev/icons?i=react,nextjs,js,ts,html,css,tailwind,bootstrap,php,laravel,adonis,nestjs,express,postgres,mysql,cs,c,dotnet,linux,ubuntu,git,github,angular,reactnative&perline=8" />
+<img src="https://skillicons.dev/icons?i=react,nextjs,js,ts,html,css,tailwind,bootstrap,php,laravel,adonis,nestjs,express,postgres,mysql,cs,c,dotnet,aspnetcore,linux,ubuntu,git,github,angular,reactnative&perline=8&size=40" />
 </div>
 
 ## Estatísticas
